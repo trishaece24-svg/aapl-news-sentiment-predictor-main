@@ -1,0 +1,25 @@
+{
+  "project": "Next-day AAPL direction: price-only vs price + importance-weighted FinBERT news sentiment",
+  "news_window": [
+    "2022-06-08",
+    "2023-12-18"
+  ],
+  "trading_days": 385,
+  "news_headlines_scored": 7732,
+  "single_split_test_days": 77,
+  "single_split_naive_accuracy": 0.5844,
+  "walk_forward_balanced_accuracy": {
+    "naive|always_majority|balanced_weights=False": 0.5,
+    "price_only|LogReg|balanced_weights=False": 0.5097,
+    "price_only|LogReg|balanced_weights=True": 0.5165,
+    "price_only|RandomForest|balanced_weights=False": 0.5057,
+    "price_only|RandomForest|balanced_weights=True": 0.516,
+    "price_plus_sentiment|LogReg|balanced_weights=False": 0.5148,
+    "price_plus_sentiment|LogReg|balanced_weights=True": 0.5164,
+    "price_plus_sentiment|RandomForest|balanced_weights=False": 0.5443,
+    "price_plus_sentiment|RandomForest|balanced_weights=True": 0.5083
+  },
+  "luck_margin": 0.0559,
+  "news_helps_reliably": false,
+  "conclusion": "No reliable evidence that news sentiment improves next-day direction prediction on this ~19-month window. The data is too small to separate a small real effect from noise."
+}
